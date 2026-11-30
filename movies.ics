@@ -32,6 +32,12 @@ SUMMARY:🎬 Narcs(Wide)
 UID:20270820-NarcsWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
+SUMMARY:🎬 Spider-Man: [Brand New] Brand New Day(Wide)
+UID:20261204-SpiderManBrandNewBrandNewDayWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270730
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 A Quiet Place Part III(Wide)
@@ -48,12 +54,6 @@ DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Lionsgate\nSource: The Numbers
 SUMMARY:🎬 Monkey Quest(Wide)
 UID:20271225-MonkeyQuestWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Distributor: Sony Pictures Classics\nSource: The Numbers
-SUMMARY:🎬 Bitter Christmas(Expands Wide)
-UID:20261125-BitterChristmasExpandsWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
@@ -90,12 +90,6 @@ DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Vertical Entertainment\nSource: The Numbers
 SUMMARY:🎬 The Last Resort(Wide)
 UID:20271225-TheLastResortWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Distributor: Netflix\nSource: The Numbers
-SUMMARY:🎬 The Further Mis-Adventures of Cliff Booth(IMAX)
-UID:20261125-TheFurtherMisAdventuresofCliffBoothIMAX@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270115
@@ -138,12 +132,6 @@ DTSTART;VALUE=DATE:20280728
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Ghost Rider(Wide)
 UID:20280728-GhostRiderWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: Watermelon Pictures\nSource: The Numbers
-SUMMARY:🎬 Who Is Still Alive(Oscar Qualifying Run)
-UID:20261127-WhoIsStillAliveOscarQualifyingRun@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270108
@@ -324,12 +312,6 @@ DTSTART;VALUE=DATE:20271001
 DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
 SUMMARY:🎬 Untitled Denzel Washington/Christopher McQuarrie Thriller(Wide)
 UID:20271001-UntitledDenzelWashingtonChristopherMcQuarrieThrillerWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270226
-DESCRIPTION:Distributor: Iconic Releasing\nSource: The Numbers
-SUMMARY:🎬 The Flood: End of All Mankind(Limited)
-UID:20270226-TheFloodEndofAllMankindLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
@@ -620,6 +602,12 @@ SUMMARY:🎬 Untitled Disney Movie(Wide)
 UID:20281110-UntitledDisneyMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+DESCRIPTION:Distributor: Iconic Releasing\nSource: The Numbers
+SUMMARY:🎬 Ringu & Ju-On: The Grudge(Special Engagement)
+UID:20270121-RinguJuOnTheGrudgeSpecialEngagement@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270402
 DESCRIPTION:Distributor: Focus Features\nSource: The Numbers
 SUMMARY:🎬 Play House(Wide)
@@ -672,12 +660,6 @@ DTSTART;VALUE=DATE:20270716
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Crawl 2(Wide)
 UID:20270716-Crawl2Wide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Distributor: Universal\nSource: The Numbers
-SUMMARY:🎬 Focker-in-Law(Wide)
-UID:20261125-FockerinLawWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
@@ -1010,18 +992,6 @@ SUMMARY:🎬 Untitled Angel Studios Film(Wide)
 UID:20270702-UntitledAngelStudiosFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
-SUMMARY:🎬 Hexed(Wide)
-UID:20261125-HexedWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: Sarigama Cinemas\nSource: The Numbers
-SUMMARY:🎬 High(Limited)
-UID:20261127-HighLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280609
 DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
 SUMMARY:🎬 The Mandela Catalogue Movie(Wide)
@@ -1050,12 +1020,6 @@ DTSTART;VALUE=DATE:20291005
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Untitled Disney Film(Wide)
 UID:20291005-UntitledDisneyFilmWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: Shudder\nSource: The Numbers
-SUMMARY:🎬 The Holy Boy(Limited)
-UID:20261127-TheHolyBoyLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280317
@@ -1092,12 +1056,6 @@ DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
 SUMMARY:🎬 The Haunting in Wicker Park(Wide)
 UID:20271225-TheHauntinginWickerParkWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Distributor: A24\nSource: The Numbers
-SUMMARY:🎬 Club Kid(Expands Wide)
-UID:20261125-ClubKidExpandsWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280922
@@ -1160,22 +1118,16 @@ SUMMARY:🎬 CoComelon: The Movie(Wide)
 UID:20270219-CoComelonTheMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261126
-DESCRIPTION:Distributor: Angel Studios\nSource: The Numbers
-SUMMARY:🎬 Hershey(Wide)
-UID:20261126-HersheyWide@numbers
+DTSTART;VALUE=DATE:20270924
+DESCRIPTION:Distributor: Universal\nSource: The Numbers
+SUMMARY:🎬 Untitled Dreamworks Animation Event Film(Wide)
+UID:20270924-UntitledDreamworksAnimationEventFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270630
 DESCRIPTION:Distributor: Universal\nSource: The Numbers
 SUMMARY:🎬 Shrek 5(IMAX)
 UID:20270630-Shrek5IMAX@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270924
-DESCRIPTION:Distributor: Universal\nSource: The Numbers
-SUMMARY:🎬 Untitled Dreamworks Animation Event Film(Wide)
-UID:20270924-UntitledDreamworksAnimationEventFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270604
@@ -1224,12 +1176,6 @@ DTSTART;VALUE=DATE:20270903
 DESCRIPTION:Distributor: 20th Century Studios\nSource: The Numbers
 SUMMARY:🎬 The New Simpsons Movie(Wide)
 UID:20270903-TheNewSimpsonsMovieWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: \nSource: The Numbers
-SUMMARY:🎬 Prempaatta(Limited)
-UID:20261127-PrempaattaLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
@@ -1314,12 +1260,6 @@ DTSTART;VALUE=DATE:20270319
 DESCRIPTION:Distributor: Prathyangira Cinemas\nSource: The Numbers
 SUMMARY:🎬 Fauzi(Wide)
 UID:20270319-FauziWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: IFC Entertainment Group\nSource: The Numbers
-SUMMARY:🎬 Tangles(Oscar Qualifying Run)
-UID:20261127-TanglesOscarQualifyingRun@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20291221
@@ -1508,12 +1448,6 @@ SUMMARY:🎬 Varanasi(Wide)
 UID:20270407-VaranasiWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: Prime Media Pictures\nSource: The Numbers
-SUMMARY:🎬 Irandu Vaanam(Limited)
-UID:20261127-IranduVaanamLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271008
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Untitled Disney Film(Wide)
@@ -1536,12 +1470,6 @@ DTSTART;VALUE=DATE:20261218
 DESCRIPTION:Distributor: Saban Films\nSource: The Numbers
 SUMMARY:🎬 Frostbite(Limited)
 UID:20261218-FrostbiteLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: Indican Pictures\nSource: The Numbers
-SUMMARY:🎬 Pickleheads(Limited)
-UID:20261127-PickleheadsLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270129
@@ -1676,6 +1604,12 @@ SUMMARY:🎬 Heart Eyes 2(Wide)
 UID:20280204-HeartEyes2Wide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270630
+DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
+SUMMARY:🎬 The Summer I Turned Pretty: The Movie(Wide)
+UID:20270630-TheSummerITurnedPrettyTheMovieWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Watermelon Pictures\nSource: The Numbers
 SUMMARY:🎬 The Accompanist(Wide)
@@ -1710,6 +1644,12 @@ DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
 SUMMARY:🎬 4 Kids Walk Into a Bank(Wide)
 UID:20271225-4KidsWalkIntoaBankWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270226
+DESCRIPTION:Distributor: Iconic Releasing\nSource: The Numbers
+SUMMARY:🎬 The Flood: End of Mankind(Limited)
+UID:20270226-TheFloodEndofMankindLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280721
@@ -1808,12 +1748,6 @@ SUMMARY:🎬 Untitled Disney Film(Wide)
 UID:20270917-UntitledDisneyFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Distributor: Netflix\nSource: The Numbers
-SUMMARY:🎬 14th(Limited)
-UID:20261127-14thLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
 SUMMARY:🎬 Lizard Music(Wide)
@@ -1824,12 +1758,6 @@ DTSTART;VALUE=DATE:20291221
 DESCRIPTION:Distributor: Angel Studios\nSource: The Numbers
 SUMMARY:🎬 Old Man in the Dunes(Wide)
 UID:20291221-OldManintheDunesWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Distributor: Neon\nSource: The Numbers
-SUMMARY:🎬 All of a Sudden(Limited)
-UID:20261125-AllofaSuddenLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261230
@@ -2100,6 +2028,12 @@ DTSTART;VALUE=DATE:20280204
 DESCRIPTION:Distributor: Universal\nSource: The Numbers
 SUMMARY:🎬 Murder\, She Wrote(Wide)
 UID:20280204-MurderSheWroteWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: VRC\nSource: The Numbers
+SUMMARY:🎬 Games We Play(Limited)
+UID:20261204-GamesWePlayLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270115
