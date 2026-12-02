@@ -440,6 +440,12 @@ SUMMARY:🎬 Molepeople(Wide)
 UID:20270827-MolepeopleWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271225
+DESCRIPTION:Distributor: \nSource: The Numbers
+SUMMARY:🎬 The Absence of Violet(Limited)
+UID:20271225-TheAbsenceofVioletLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270820
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Get Lite(Wide)
@@ -474,6 +480,12 @@ DTSTART;VALUE=DATE:20270312
 DESCRIPTION:Distributor: \nSource: The Numbers
 SUMMARY:🎬 Singh 2.0(Limited)
 UID:20270312-Singh20Limited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271119
+DESCRIPTION:Distributor: Searchlight Pictures\nSource: The Numbers
+SUMMARY:🎬 The Families Stone(Wide)
+UID:20271119-TheFamiliesStoneWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
@@ -1068,6 +1080,12 @@ DTSTART;VALUE=DATE:20280519
 DESCRIPTION:Distributor: Universal\nSource: The Numbers
 SUMMARY:🎬 Miami Vice ‘85(Wide)
 UID:20280519-MiamiVice85Wide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271225
+DESCRIPTION:Distributor: Searchlight Pictures\nSource: The Numbers
+SUMMARY:🎬 Sweetsick(Wide)
+UID:20271225-SweetsickWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270630
@@ -1892,6 +1910,12 @@ SUMMARY:🎬 The Bluey Movie(Wide)
 UID:20270806-TheBlueyMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270129
+DESCRIPTION:Distributor: Indican Pictures\nSource: The Numbers
+SUMMARY:🎬 Pickleheads(Limited)
+UID:20270129-PickleheadsLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280114
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Longlegs(Wide)
@@ -2100,6 +2124,12 @@ DTSTART;VALUE=DATE:20290713
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Untitled Marvel Movie(Wide)
 UID:20290713-UntitledMarvelMovieWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DESCRIPTION:Distributor: \nSource: The Numbers
+SUMMARY:🎬 The Red Hangar(Limited)
+UID:20270115-TheRedHangarLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270521
