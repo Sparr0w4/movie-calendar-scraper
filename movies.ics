@@ -56,6 +56,12 @@ SUMMARY:🎬 Monkey Quest(Wide)
 UID:20271225-MonkeyQuestWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Marudhar Entertainment\nSource: The Numbers
+SUMMARY:🎬 Eetha(Limited)
+UID:20261204-EethaLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Antenna Releasing\nSource: The Numbers
 SUMMARY:🎬 Lemonade Blessing(Limited)
@@ -146,6 +152,12 @@ SUMMARY:🎬 Day Drinker(Wide)
 UID:20270326-DayDrinkerWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Two Wolves Films\nSource: The Numbers
+SUMMARY:🎬 Bucks Harbor(Limited)
+UID:20261204-BucksHarborLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: \nSource: The Numbers
 SUMMARY:🎬 A Boy Named Brenda(Limited)
@@ -212,6 +224,12 @@ SUMMARY:🎬 Untitled Disney Film(Wide)
 UID:20270618-UntitledDisneyFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271225
+DESCRIPTION:Distributor: Black Bear Pictures\nSource: The Numbers
+SUMMARY:🎬 They Know(Wide)
+UID:20271225-TheyKnowWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270319
 DESCRIPTION:Distributor: Cineverse\nSource: The Numbers
 SUMMARY:🎬 Wolf Cre3k(Wide)
@@ -234,6 +252,12 @@ DTSTART;VALUE=DATE:20291221
 DESCRIPTION:Distributor: Iconic Releasing\nSource: The Numbers
 SUMMARY:🎬 Stiletto(Wide)
 UID:20291221-StilettoWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Sony Pictures Classics\nSource: The Numbers
+SUMMARY:🎬 Iron Boy(Limited)
+UID:20261204-IronBoyLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280218
@@ -396,12 +420,6 @@ DTSTART;VALUE=DATE:20270312
 DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
 SUMMARY:🎬 The Chosen Crucifixion(Wide)
 UID:20270312-TheChosenCrucifixionWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Distributor: Searchlight Pictures\nSource: The Numbers
-SUMMARY:🎬 Behemoth!(Limited)
-UID:20261204-BehemothLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270326
@@ -614,6 +632,12 @@ SUMMARY:🎬 Untitled Disney Movie(Wide)
 UID:20281110-UntitledDisneyMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DESCRIPTION:Distributor: \nSource: The Numbers
+SUMMARY:🎬 Power Trip(Limited)
+UID:20270108-PowerTripLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:Distributor: Iconic Releasing\nSource: The Numbers
 SUMMARY:🎬 Ringu & Ju-On: The Grudge(Special Engagement)
@@ -630,6 +654,12 @@ DTSTART;VALUE=DATE:20281215
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Black Panther 3(Wide)
 UID:20281215-BlackPanther3Wide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Reel Citrus\nSource: The Numbers
+SUMMARY:🎬 A Little Dream of Me(Limited)
+UID:20261204-ALittleDreamofMeLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271022
@@ -789,7 +819,7 @@ UID:20270716-UntitledWarnerBrosEventFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Distributor: \nSource: The Numbers
+DESCRIPTION:Distributor: Fable\nSource: The Numbers
 SUMMARY:🎬 Gods Don’t Give Gifts(Limited)
 UID:20261204-GodsDontGiveGiftsLimited@numbers
 END:VEVENT
@@ -866,6 +896,12 @@ SUMMARY:🎬 Narnia: The Magician’s Nephew(Wide)
 UID:20270212-NarniaTheMagiciansNephewWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DESCRIPTION:Distributor: Black Bear Pictures\nSource: The Numbers
+SUMMARY:🎬 Wife & Dog(Wide)
+UID:20270212-WifeDogWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270319
 DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
 SUMMARY:🎬 The Nightingale(Wide)
@@ -938,6 +974,12 @@ SUMMARY:🎬 Untitled Disney Film(Wide)
 UID:20290803-UntitledDisneyFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270305
+DESCRIPTION:Distributor: Neon\nSource: The Numbers
+SUMMARY:🎬 Bad Lieutenant: Tokyo(Limited)
+UID:20270305-BadLieutenantTokyoLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261205
 DESCRIPTION:Distributor: Fathom Entertainment\nSource: The Numbers
 SUMMARY:🎬 Romeo+Juliet(Special Engagement\, re-release)
@@ -972,6 +1014,12 @@ DTSTART;VALUE=DATE:20270507
 DESCRIPTION:Distributor: Focus Features\nSource: The Numbers
 SUMMARY:🎬 Anything But Ghosts(Wide)
 UID:20270507-AnythingButGhostsWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Independent Lens\nSource: The Numbers
+SUMMARY:🎬 Jane Elliott Against the World(Limited)
+UID:20261204-JaneElliottAgainsttheWorldLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270226
@@ -1148,6 +1196,12 @@ SUMMARY:🎬 Shrek 5(IMAX)
 UID:20270630-Shrek5IMAX@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Aura Entertainment\nSource: The Numbers
+SUMMARY:🎬 The Fox(Limited)
+UID:20261204-TheFoxLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270604
 DESCRIPTION:Distributor: Lionsgate\nSource: The Numbers
 SUMMARY:🎬 John Rambo(Wide)
@@ -1158,12 +1212,6 @@ DTSTART;VALUE=DATE:20270305
 DESCRIPTION:Distributor: Fathom Entertainment\nSource: The Numbers
 SUMMARY:🎬 One in a Million(Limited)
 UID:20270305-OneinaMillionLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270219
-DESCRIPTION:Distributor: Black Bear Pictures\nSource: The Numbers
-SUMMARY:🎬 Wife & Dog(Wide)
-UID:20270219-WifeDogWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270305
@@ -1353,12 +1401,6 @@ UID:20270108-EverybodyDigsBillEvansLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Distributor: Magenta Light Studios\nSource: The Numbers
-SUMMARY:🎬 Flavia(Wide)
-UID:20261204-FlaviaWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Distributor: Music & Movies LLC\nSource: The Numbers
 SUMMARY:🎬 Train(Limited)
 UID:20261204-TrainLimited@numbers
@@ -1428,6 +1470,18 @@ DTSTART;VALUE=DATE:20291221
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 Matrix 5(Wide)
 UID:20291221-Matrix5Wide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Searchlight Pictures\nSource: The Numbers
+SUMMARY:🎬 Behemoth!(Wide)
+UID:20261204-BehemothWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Magenta Light Studios\nSource: The Numbers
+SUMMARY:🎬 Flavia: Girl Detective(Wide)
+UID:20261204-FlaviaGirlDetectiveWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270402
@@ -1778,6 +1832,12 @@ SUMMARY:🎬 Old Man in the Dunes(Wide)
 UID:20291221-OldManintheDunesWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Magnolia Pictures\nSource: The Numbers
+SUMMARY:🎬 Just Look Up(Limited)
+UID:20261204-JustLookUpLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261230
 DESCRIPTION:Distributor: Watermelon Pictures\nSource: The Numbers
 SUMMARY:🎬 The Promise(Limited)
@@ -2048,6 +2108,12 @@ SUMMARY:🎬 The Beatles Cinematic Event: George(Wide)
 UID:20280407-TheBeatlesCinematicEventGeorgeWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261212
+DESCRIPTION:Distributor: Fathom Entertainment\nSource: The Numbers
+SUMMARY:🎬 The Met: Live in HD — The Magic Flute (encore)(Special Engagement\, re-release)
+UID:20261212-TheMetLiveinHDTheMagicFluteencoreSpecialEngagementrerelease@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280204
 DESCRIPTION:Distributor: Universal\nSource: The Numbers
 SUMMARY:🎬 Murder\, She Wrote(Wide)
@@ -2082,6 +2148,12 @@ DTSTART;VALUE=DATE:20291221
 DESCRIPTION:Distributor: Unified Pictures\nSource: The Numbers
 SUMMARY:🎬 The Ark and the Aardvark(Limited)
 UID:20291221-TheArkandtheAardvarkLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: MUBI\nSource: The Numbers
+SUMMARY:🎬 A Long Winter(Limited)
+UID:20261204-ALongWinterLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270716
@@ -2127,7 +2199,7 @@ UID:20290713-UntitledMarvelMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270115
-DESCRIPTION:Distributor: \nSource: The Numbers
+DESCRIPTION:Distributor: Pragda Films\nSource: The Numbers
 SUMMARY:🎬 The Red Hangar(Limited)
 UID:20270115-TheRedHangarLimited@numbers
 END:VEVENT
@@ -2142,6 +2214,12 @@ DTSTART;VALUE=DATE:20261225
 DESCRIPTION:Distributor: A24\nSource: The Numbers
 SUMMARY:🎬 The Debut(Expands Wide)
 UID:20261225-TheDebutExpandsWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261205
+DESCRIPTION:Distributor: Antenna Releasing\nSource: The Numbers
+SUMMARY:🎬 67 Bombs to Enid(Limited)
+UID:20261205-67BombstoEnidLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270924
