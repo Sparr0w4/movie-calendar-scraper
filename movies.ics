@@ -1040,6 +1040,12 @@ SUMMARY:🎬 Gremlins 3(Wide)
 UID:20281006-Gremlins3Wide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Distributor: Magnolia Pictures\nSource: The Numbers
+SUMMARY:🎬 Just Look Up(Oscar Qualifying Run)
+UID:20261204-JustLookUpOscarQualifyingRun@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270702
 DESCRIPTION:Distributor: Angel Studios\nSource: The Numbers
 SUMMARY:🎬 Untitled Angel Studios Film(Wide)
@@ -1110,6 +1116,12 @@ DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
 SUMMARY:🎬 The Haunting in Wicker Park(Wide)
 UID:20271225-TheHauntinginWickerParkWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+DESCRIPTION:Distributor: Neon\nSource: The Numbers
+SUMMARY:🎬 Artificial(Expands Wide)
+UID:20270108-ArtificialExpandsWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
@@ -1406,6 +1418,12 @@ SUMMARY:🎬 Everybody Digs Bill Evans(Limited)
 UID:20270108-EverybodyDigsBillEvansLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DESCRIPTION:Distributor: Neon\nSource: The Numbers
+SUMMARY:🎬 Artificial(Limited)
+UID:20261225-ArtificialLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Distributor: Phars Films\nSource: The Numbers
 SUMMARY:🎬 Vrushakarma(Limited)
@@ -1428,6 +1446,12 @@ DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Distributor: 1221 Films\nSource: The Numbers
 SUMMARY:🎬 Demon Dancer: Sua/Nara(Limited)
 UID:20261204-DemonDancerSuaNaraLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270326
+DESCRIPTION:Distributor: Magnolia Pictures\nSource: The Numbers
+SUMMARY:🎬 Just Look Up(Limited)
+UID:20270326-JustLookUpLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20281013
@@ -1862,12 +1886,6 @@ SUMMARY:🎬 Old Man in the Dunes(Wide)
 UID:20291221-OldManintheDunesWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Distributor: Magnolia Pictures\nSource: The Numbers
-SUMMARY:🎬 Just Look Up(Limited)
-UID:20261204-JustLookUpLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261230
 DESCRIPTION:Distributor: Watermelon Pictures\nSource: The Numbers
 SUMMARY:🎬 The Promise(Limited)
@@ -1944,12 +1962,6 @@ DTSTART;VALUE=DATE:20270129
 DESCRIPTION:Distributor: A24\nSource: The Numbers
 SUMMARY:🎬 Slayground(Wide)
 UID:20270129-SlaygroundWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: Neon\nSource: The Numbers
-SUMMARY:🎬 Artificial(Wide)
-UID:20261225-ArtificialWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
