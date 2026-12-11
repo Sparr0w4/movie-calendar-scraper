@@ -236,6 +236,12 @@ SUMMARY:🎬 Beach Read(Wide)
 UID:20270507-BeachReadWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DESCRIPTION:Distributor: ILLUME Films\nSource: The Numbers
+SUMMARY:🎬 Good Trip(Limited)
+UID:20270115-GoodTripLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270514
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 F.A.S.T.(Wide)
@@ -456,6 +462,12 @@ DTSTART;VALUE=DATE:20271119
 DESCRIPTION:Distributor: Searchlight Pictures\nSource: The Numbers
 SUMMARY:🎬 The Families Stone(Wide)
 UID:20271119-TheFamiliesStoneWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270120
+DESCRIPTION:Distributor: Strand Releasing\nSource: The Numbers
+SUMMARY:🎬 In a Whisper(Limited)
+UID:20270120-InaWhisperLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261211
@@ -1220,6 +1232,12 @@ SUMMARY:🎬 Untitled Universal Event Film(Wide)
 UID:20281027-UntitledUniversalEventFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:Distributor: VRC\nSource: The Numbers
+SUMMARY:🎬 Sanctuary(Limited)
+UID:20261211-SanctuaryLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20290629
 DESCRIPTION:Distributor: Universal\nSource: The Numbers
 SUMMARY:🎬 Untitled Illumination Event Film(Wide)
@@ -1422,6 +1440,12 @@ DTSTART;VALUE=DATE:20261211
 DESCRIPTION:Distributor: Amazon MGM Studios\nSource: The Numbers
 SUMMARY:🎬 Project Hail Mary(Wide)
 UID:20261211-ProjectHailMaryWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:Distributor: Bleecker Street\nSource: The Numbers
+SUMMARY:🎬 Tender Loving Care(Limited)
+UID:20261211-TenderLovingCareLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
