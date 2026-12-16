@@ -45,12 +45,6 @@ UID:20280211-UntitledDisneyFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
-DESCRIPTION:Distributor: Lionsgate\nSource: The Numbers
-SUMMARY:🎬 Monkey Quest(Wide)
-UID:20271225-MonkeyQuestWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Antenna Releasing\nSource: The Numbers
 SUMMARY:🎬 Lemonade Blessing(Limited)
 UID:20271225-LemonadeBlessingLimited@numbers
@@ -162,6 +156,12 @@ DTSTART;VALUE=DATE:20270122
 DESCRIPTION:Distributor: Cineverse\nSource: The Numbers
 SUMMARY:🎬 Air Bud Returns(Wide)
 UID:20270122-AirBudReturnsWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+DESCRIPTION:Distributor: Iconic Releasing\nSource: The Numbers
+SUMMARY:🎬 Audition(Special Engagement\, re-release)
+UID:20270304-AuditionSpecialEngagementrerelease@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270305
@@ -384,6 +384,12 @@ DTSTART;VALUE=DATE:20270827
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Molepeople(Wide)
 UID:20270827-MolepeopleWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270409
+DESCRIPTION:Distributor: GKIDS\nSource: The Numbers
+SUMMARY:🎬 Chiikawa the Movie: The Secret of the Mermaid Island(Wide)
+UID:20270409-ChiikawatheMovieTheSecretoftheMermaidIslandWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
@@ -1107,6 +1113,12 @@ UID:20270205-LiceWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
+DESCRIPTION:Distributor: VRC\nSource: The Numbers
+SUMMARY:🎬 The Watcher(Limited)
+UID:20261218-TheWatcherLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 Dune: Part Three(Wide)
 UID:20261218-DunePartThreeWide@numbers
@@ -1266,6 +1278,12 @@ DTSTART;VALUE=DATE:20270326
 DESCRIPTION:Distributor: Greenwich Entertainment\nSource: The Numbers
 SUMMARY:🎬 Nagi Notes(Limited)
 UID:20270326-NagiNotesLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270820
+DESCRIPTION:Distributor: Lionsgate\nSource: The Numbers
+SUMMARY:🎬 Monkey Quest(Wide)
+UID:20270820-MonkeyQuestWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20291221
@@ -1496,6 +1514,12 @@ SUMMARY:🎬 Hello Kitty(Wide)
 UID:20280721-HelloKittyWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270820
+DESCRIPTION:Distributor: Neon\nSource: The Numbers
+SUMMARY:🎬 The Young People(Wide)
+UID:20270820-TheYoungPeopleWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280310
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Ghost Market(Wide)
@@ -1512,6 +1536,12 @@ DTSTART;VALUE=DATE:20280922
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 Dynamic Duo(Wide)
 UID:20280922-DynamicDuoWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270219
+DESCRIPTION:Distributor: Greenwich Entertainment\nSource: The Numbers
+SUMMARY:🎬 Run Amok(Limited)
+UID:20270219-RunAmokLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280114
@@ -1620,6 +1650,12 @@ DTSTART;VALUE=DATE:20280407
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 Evil Dead Wrath(Wide)
 UID:20280407-EvilDeadWrathWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270430
+DESCRIPTION:Distributor: Seismic Releasing\nSource: The Numbers
+SUMMARY:🎬 Treasure Trekkers(Wide)
+UID:20270430-TreasureTrekkersWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270326
