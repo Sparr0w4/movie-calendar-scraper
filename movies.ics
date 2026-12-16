@@ -1478,6 +1478,12 @@ SUMMARY:🎬 It’s a Wonderful Life(Limited\, re-release)
 UID:20261218-ItsaWonderfulLifeLimitedrerelease@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270102
+DESCRIPTION:Distributor: GAGA Corporation\nSource: The Numbers
+SUMMARY:🎬 Puella Magi Madoka Magica the Movie -Rebellion-(Special Engagement\, re-release)
+UID:20270102-PuellaMagiMadokaMagicatheMovieRebellionSpecialEngagementrerelease@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270521
 DESCRIPTION:Distributor: Vertical Entertainment\nSource: The Numbers
 SUMMARY:🎬 Recluse(Wide)
