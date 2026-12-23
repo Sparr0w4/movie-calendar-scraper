@@ -296,12 +296,6 @@ SUMMARY:🎬 The Night of Broken Glass(Limited)
 UID:20270129-TheNightofBrokenGlassLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270130
-DESCRIPTION:Distributor: Indican Pictures\nSource: The Numbers
-SUMMARY:🎬 Pickleheads(Limited)
-UID:20270130-PickleheadsLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280114
 DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
 SUMMARY:🎬 Grandgear(Wide)
@@ -672,6 +666,12 @@ DTSTART;VALUE=DATE:20270716
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Crawl 2(Wide)
 UID:20270716-Crawl2Wide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271225
+DESCRIPTION:Distributor: Leawood Films\nSource: The Numbers
+SUMMARY:🎬 Empire City(Wide)
+UID:20271225-EmpireCityWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270119
@@ -1134,6 +1134,12 @@ DTSTART;VALUE=DATE:20270305
 DESCRIPTION:Distributor: Fathom Entertainment\nSource: The Numbers
 SUMMARY:🎬 One in a Million(Limited)
 UID:20270305-OneinaMillionLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270129
+DESCRIPTION:Distributor: Indican Pictures\nSource: The Numbers
+SUMMARY:🎬 Nika & Madison(Limited)
+UID:20270129-NikaMadisonLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270305
@@ -1710,6 +1716,12 @@ DTSTART;VALUE=DATE:20261230
 DESCRIPTION:Distributor: Watermelon Pictures\nSource: The Numbers
 SUMMARY:🎬 The Promise(Limited)
 UID:20261230-ThePromiseLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DESCRIPTION:Distributor: Indican Pictures\nSource: The Numbers
+SUMMARY:🎬 Pickleheads(Limited)
+UID:20270115-PickleheadsLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271008
