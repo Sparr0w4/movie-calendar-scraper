@@ -236,6 +236,12 @@ SUMMARY:🎬 F.A.S.T.(Wide)
 UID:20270514-FASTWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271225
+DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
+SUMMARY:🎬 Animal Friends(Wide)
+UID:20271225-AnimalFriendsWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20281220
 DESCRIPTION:Distributor: Universal\nSource: The Numbers
 SUMMARY:🎬 Untitled Universal Event Film(Wide)
@@ -1148,12 +1154,6 @@ SUMMARY:🎬 Untitled DC Event Film(Wide)
 UID:20270305-UntitledDCEventFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270122
-DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
-SUMMARY:🎬 Animal Friends(Wide)
-UID:20270122-AnimalFriendsWide@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270210
 DESCRIPTION:Distributor: Netflix\nSource: The Numbers
 SUMMARY:🎬 Narnia(IMAX)
@@ -1208,6 +1208,12 @@ SUMMARY:🎬 Lice(Wide)
 UID:20270205-LiceWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270917
+DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
+SUMMARY:🎬 Nasty(Wide)
+UID:20270917-NastyWide@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270205
 DESCRIPTION:Distributor: Lionsgate\nSource: The Numbers
 SUMMARY:🎬 Karoshi(Wide)
@@ -1224,12 +1230,6 @@ DTSTART;VALUE=DATE:20261225
 DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
 SUMMARY:🎬 Jumanji: Open World(IMAX)
 UID:20261225-JumanjiOpenWorldIMAX@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270226
-DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
-SUMMARY:🎬 The Revenge of La Llorona(Wide)
-UID:20270226-TheRevengeofLaLloronaWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270319
@@ -1812,6 +1812,12 @@ DTSTART;VALUE=DATE:20281103
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 The Lunar Chronicles(Wide)
 UID:20281103-TheLunarChroniclesWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270521
+DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
+SUMMARY:🎬 The Revenge of La Llorona(Wide)
+UID:20270521-TheRevengeofLaLloronaWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270806
