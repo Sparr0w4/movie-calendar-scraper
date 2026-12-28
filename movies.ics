@@ -308,12 +308,6 @@ SUMMARY:🎬 Grandgear(Wide)
 UID:20280114-GrandgearWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
-SUMMARY:🎬 The Angry Birds Movie 3(Wide)
-UID:20261223-TheAngryBirdsMovie3Wide@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280602
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Untitled Days of Thunder Sequel(Wide)
@@ -450,12 +444,6 @@ DTSTART;VALUE=DATE:20280407
 DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
 SUMMARY:🎬 The Beatles Cinematic Event: Paul(Wide)
 UID:20280407-TheBeatlesCinematicEventPaulWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: Focus Features\nSource: The Numbers
-SUMMARY:🎬 Werwulf(Wide)
-UID:20261225-WerwulfWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270416
@@ -794,12 +782,6 @@ SUMMARY:🎬 Look Back(Limited)
 UID:20261230-LookBackLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: MUBI\nSource: The Numbers
-SUMMARY:🎬 Coward(Limited)
-UID:20261225-CowardLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20280811
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Untitled Disney Film(Wide)
@@ -924,12 +906,6 @@ DTSTART;VALUE=DATE:20270219
 DESCRIPTION:Distributor: Roadside Attractions\nSource: The Numbers
 SUMMARY:🎬 2027 Oscar-Nominated Shorts(Limited)
 UID:20270219-2027OscarNominatedShortsLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: \nSource: The Numbers
-SUMMARY:🎬 Nutmeg & Mistletoe(Limited)
-UID:20261225-NutmegMistletoeLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20290803
@@ -1172,12 +1148,6 @@ SUMMARY:🎬 The New Simpsons Movie(Wide)
 UID:20270903-TheNewSimpsonsMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
-SUMMARY:🎬 Jumanji: Open World(Wide)
-UID:20261225-JumanjiOpenWorldWide@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20281006
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 Untitled Disney Film(Wide)
@@ -1218,12 +1188,6 @@ DTSTART;VALUE=DATE:20270129
 DESCRIPTION:Distributor: Walt Disney\nSource: The Numbers
 SUMMARY:🎬 The Prestige(IMAX\, re-release)
 UID:20270129-ThePrestigeIMAXrerelease@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: Sony Pictures\nSource: The Numbers
-SUMMARY:🎬 Jumanji: Open World(IMAX)
-UID:20261225-JumanjiOpenWorldIMAX@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270319
@@ -1308,12 +1272,6 @@ DTSTART;VALUE=DATE:20270108
 DESCRIPTION:Distributor: Cohen Media Group\nSource: The Numbers
 SUMMARY:🎬 Everybody Digs Bill Evans(Limited)
 UID:20270108-EverybodyDigsBillEvansLimited@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: Neon\nSource: The Numbers
-SUMMARY:🎬 Artificial(Limited)
-UID:20261225-ArtificialLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270205
@@ -1452,12 +1410,6 @@ DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
 SUMMARY:🎬 Cosmic Motors(Wide)
 UID:20271225-CosmicMotorsWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:Distributor: Red Chillies Entertainment\nSource: The Numbers
-SUMMARY:🎬 King(Limited)
-UID:20261224-KingLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
@@ -1868,12 +1820,6 @@ SUMMARY:🎬 Jason Statham Stole My Bike(Wide)
 UID:20270806-JasonStathamStoleMyBikeWide@numbers
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: Paramount Pictures\nSource: The Numbers
-SUMMARY:🎬 Mr. Irrelevant(Wide)
-UID:20261225-MrIrrelevantWide@numbers
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261230
 DESCRIPTION:Distributor: \nSource: The Numbers
 SUMMARY:🎬 Saurus City(Limited)
@@ -2064,12 +2010,6 @@ DTSTART;VALUE=DATE:20270521
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 Bad Fairies(Wide)
 UID:20270521-BadFairiesWide@numbers
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:Distributor: A24\nSource: The Numbers
-SUMMARY:🎬 The Debut(Expands Wide)
-UID:20261225-TheDebutExpandsWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270924
