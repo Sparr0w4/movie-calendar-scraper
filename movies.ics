@@ -74,6 +74,12 @@ SUMMARY:🎬 Untitled Universal Event Film(Wide)
 UID:20281117-UntitledUniversalEventFilmWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+DESCRIPTION:Distributor: Well Go USA\nSource: The Numbers
+SUMMARY:🎬 A Cool Fish 3(Limited)
+UID:20270115-ACoolFish3Limited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271225
 DESCRIPTION:Distributor: Vertical Entertainment\nSource: The Numbers
 SUMMARY:🎬 The Last Resort(Wide)
@@ -84,6 +90,12 @@ DTSTART;VALUE=DATE:20270101
 DESCRIPTION:Distributor: \nSource: The Numbers
 SUMMARY:🎬 Goodbye South\, Goodbye(Limited)
 UID:20270101-GoodbyeSouthGoodbyeLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DESCRIPTION:Distributor: Magnolia Pictures\nSource: The Numbers
+SUMMARY:🎬 Patti Smith: Year of Horses(Limited)
+UID:20270212-PattiSmithYearofHorsesLimited@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270115
@@ -732,6 +744,12 @@ DTSTART;VALUE=DATE:20270813
 DESCRIPTION:Distributor: Warner Bros.\nSource: The Numbers
 SUMMARY:🎬 Shiver(Wide)
 UID:20270813-ShiverWide@numbers
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270122
+DESCRIPTION:Distributor: Viva Pictures\nSource: The Numbers
+SUMMARY:🎬 Arnie & Barney(Wide)
+UID:20270122-ArnieBarneyWide@numbers
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271112
