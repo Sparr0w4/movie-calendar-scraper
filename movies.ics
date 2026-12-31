@@ -968,6 +968,12 @@ SUMMARY:🎬 Untitled X-Men Movie(Wide)
 UID:20280505-UntitledXMenMovieWide@numbers
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270122
+DESCRIPTION:Distributor: First Child Media\nSource: The Numbers
+SUMMARY:🎬 Fatally Yours(Limited)
+UID:20270122-FatallyYoursLimited@numbers
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270507
 DESCRIPTION:Distributor: Focus Features\nSource: The Numbers
 SUMMARY:🎬 Anything But Ghosts(Wide)
